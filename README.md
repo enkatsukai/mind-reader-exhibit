@@ -14,5 +14,11 @@ In Settings, use **Add data to a category** to merge JSON phrase counts into an 
 
 View accuracy charts, category results, and the leaderboard. CSV and model JSON exports are available from the dashboard. Demo visitors are kept separate from real visitor stats and exports.
 
+## Move saved play data
+
+In Settings, download a full backup on the device that has your saved play data. On the other device, open the app, choose that backup, and confirm restore. A backup contains the learned model, visitor names and scores, round history, settings, and demo charts. Keep it private. Restoring replaces the current browser data.
+
+Backups are manual snapshots; this offline app does not sync automatically to GitHub.
+
 To clear local data, use the confirmed reset controls in Settings. Browser local storage does not sync across devices.
 
