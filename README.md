@@ -22,3 +22,11 @@ Backups are manual snapshots; this offline app does not sync automatically to Gi
 
 To clear local data, use the confirmed reset controls in Settings. Browser local storage does not sync across devices.
 
+
+## Data library
+
+- `data/mind-reader-current-dataset.json` is the current phrase model for loading in Settings.
+- `data/steam_games.json` contains the Steam game phrases used as source data.
+- `data/mind-reader-full-backup.json` is an anonymized sample full backup with visitor history, settings, demo charts, and the learned model. It is included for restore-format testing; real backups may contain names and should remain private.
+
+The latest polished exhibition build is `index_final_version.html`. It keeps the game offline and adds the refined landing screen, clearer learning charts, and multi-category JSON import.
